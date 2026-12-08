@@ -1,0 +1,6 @@
+/SystemMonitor.exe
+*.pdb
+/bin/
+/obj/
+/.vs/
+/diagnostics/
